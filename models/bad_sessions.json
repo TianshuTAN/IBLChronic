@@ -1,0 +1,17 @@
+{
+  "_comment": "Sessions excluded from all fitting and visualizations due to noisy behavioral signals or model failure. Identified by (date, session) to handle duplicate dates.",
+  "excluded": [
+    {"date": "2023-03-29", "session": "001", "reason": "noisy behavioral signals"},
+    {"date": "2023-04-06", "session": "001", "reason": "noisy behavioral signals"},
+    {"date": "2023-04-13", "session": "001", "reason": "noisy behavioral signals"},
+    {"date": "2023-04-24", "session": "002", "reason": "RRR R²=-1.20, MOV R²=-0.59"},
+    {"date": "2023-05-08", "session": "001", "reason": "RRR R²=-4.60, MOV R²=-8.40"},
+    {"date": "2023-05-09", "session": "001", "reason": "noisy behavioral signals"},
+    {"date": "2023-05-11", "session": "001", "reason": "noisy behavioral signals"},
+    {"date": "2023-05-15", "session": "002", "reason": "noisy behavioral signals; MOV R²=-12251820, only 125 trials"},
+    {"date": "2023-05-15", "session": "003", "reason": "noisy behavioral signals"},
+    {"date": "2023-05-31", "session": "001", "reason": "MOV R²=-8.71"},
+    {"date": "2023-06-01", "session": "001", "reason": "noisy behavioral signals"},
+    {"date": "2023-06-02", "session": "001", "reason": "noisy behavioral signals"}
+  ]
+}

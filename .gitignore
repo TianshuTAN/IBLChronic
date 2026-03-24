@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# SLURM logs and job scripts
+*.err
+*.log
+jobs/
+
+# Output directories
+results/
+slide_plots/
+errs/
+logs/
+
+# Claude internal
+.claude/
+CLAUDE.md
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
